@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Наставники</title>
+</head>
+
+<body>
+    <header class="fixed flex justify-between items-center w-full h-1/15 bg-white/50 backdrop-blur-md">
+        <div class="logo"><a href="index.html">EduMentor</a></div>
+        <div class="nav flex gap-10">
+            <a href="meetings.html" class="no-underline f-24">Встречи</a>
+            <a href="mentors.html" class="no-underline f-24">Наставники</a>
+        </div>
+        <div class="nav-btns flex gap-10">
+            <a href="register.html" class="btn-empty f-14">Стать наставником</a>
+            <a href="register.html" class="btn f-14">Зарегистрироваться</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="w-full flex gap-5 pt-20">
+            <div class="w-1/4 flex flex-col gap-5">
+                <h2 class="f-30">Встречи</h2>
+                <div class="flex flex-col gap-5">
+                    <div class="meet flex justify-between items-center w-full px-5 py-2">
+                        <h2 class="f-24 purple">4 мая</h2>
+                        <p>Встреча с Ивановым И.И.</p>
+                    </div>                    
+                    <div class="meet flex justify-between items-center w-full px-5 py-2">
+                        <h2 class="f-24 purple">4 мая</h2>
+                        <p>Встреча с Ивановым И.И.</p>
+                    </div>                    
+                    <div class="meet flex justify-between items-center w-full px-5 py-2">
+                        <h2 class="f-24 purple">4 мая</h2>
+                        <p>Встреча с Ивановым И.И.</p>
+                    </div>                    
+                    <div class="meet flex justify-between items-center w-full px-5 py-2">
+                        <h2 class="f-24 purple">4 мая</h2>
+                        <p>Встреча с Ивановым И.И.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-1/4 flex flex-col gap-2">
+                <div class="flex gap-2"><button class="purple f-30"> < </button><h2 class="f-30">Май</h2><button class="purple f-30"> > </button></div>
+                <div class="w-full flex flex-col">
+                    <div class="grid grid-cols-7 gap-2 place-items-center">
+                        <p class="f-14">Пн</p>
+                        <p class="f-14">Вт</p>
+                        <p class="f-14">Ср</p>
+                        <p class="f-14">Чт</p>
+                        <p class="f-14">Пт</p>
+                        <p class="f-14">Сб</p>
+                        <p class="f-14">Вс</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-7 gap-2 place-items-center">
+                    <div class="day">1</div>
+                    <div class="day">2</div>
+                    <div class="day">3</div>
+                    <div class="meet-day">4</div>
+                    <div class="day">5</div>
+                    <div class="day">6</div>
+                    <div class="day">7</div>
+                    <div class="day">8</div>
+                    <div class="today">9</div>
+                    <div class="day">10</div>
+                    <div class="day">11</div>
+                    <div class="day">12</div>
+                    <div class="day">13</div>
+                    <div class="day">14</div>
+                    <div class="day">15</div>
+                    <div class="select-day">16</div>
+                    <div class="day">17</div>
+                    <div class="day">18</div>
+                    <div class="day">19</div>
+                    <div class="day">20</div>
+                    <div class="day">21</div>
+                    <div class="day">22</div>
+                    <div class="day">23</div>
+                    <div class="day">24</div>               
+                    <div class="day">25</div>               
+                    <div class="day">26</div>               
+                    <div class="day">27</div>               
+                    <div class="day">28</div>               
+                    <div class="day">29</div>               
+                    <div class="day">30</div>               
+                    <div class="day">31</div>               
+                </div>
+
+                <div class="w-full flex flex-wrap gap-5 p-3">
+                    <div class="flex items-center gap-2">
+                        <div class="day-circle"></div>
+                        <p class="f-14">Нет встреч</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="today-circle"></div>
+                        <p class="f-14">Сегодня</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="meet-day-circle"></div>
+                        <p class="f-14">Встреча</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="select-day-circle"></div>
+                        <p class="f-14">Выбранная дата</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="w-1/2 flex flex-col gap-2">
+                <h2 class="f-30">Подробнее</h2>
+                <div class="desc w-full flex flex-col justify-between p-10 gap-5">
+                    <div class="w-full flex justify-between">
+                        <h2 class="purple f-24">Встреча с Ивановым И.И.</h2>
+                        <h2 class="purple f-24">4 Мая</h2>
+                    </div>
+                    <p>Обсудить прогресс в изучении программирования, устранить возникшие трудности и углубить знания в ключевых областях разработки программного обеспечения. Обзор выполненных заданий и проектов. Анализ проблем и ошибок, возникающих в процессе написания кода. Выполнение практических упражнений по основным темам текущего курса. Подготовка к техническим собеседованиям — разбор типичных вопросов и кейсов, отработка решений задач на разных языках программирования.</p>
+                    <h2 class="f-24 purple ">PHP</h2>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="flex justify-between items-center w-full">
+        <div class="logo">EduMentor</div>
+        <p>©2025 EduMentor Все права защищены</p>
+        <div class="gap-2 flex">
+            <img src="images/vk.png" alt="Вконтакте">
+            <img src="images/telegram.png" alt="Телеграм">
+        </div>
+    </footer>
+</body>
+
+</html>

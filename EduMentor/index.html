@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>EduMentor</title>
+</head>
+
+<body>
+
+    <header class="fixed flex justify-between items-center w-full bg-white/50 backdrop-blur-md">
+        <div class="logo"><a href="index.html">EduMentor</a></div>
+
+        <div class="nav flex gap-10">
+            <a href="meetings.html" class="no-underline f-24">Встречи</a>
+            <a href="mentors.html" class="no-underline f-24">Наставники</a>
+        </div>
+        <div class="nav-btns flex gap-10">
+            <a href="register.html" class="btn-empty f-14">Стать наставником</a>
+            <a href="register.html" class="btn f-14">Зарегистрироваться</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="banner w-full flex justify-between items-center h-[600px]">
+            <div class="banner-text w-1/2 flex flex-col gap-5">
+                <h1 class="f-60"><span class="purple">Учим</span> - и помогаем на каждом этапе</h1>
+                <p class="f-24">Стань специалистом уже сегодня</p>
+                <div class="banner-btns">
+                    <a href="#" class="btn">Зарегистрироваться</a>
+                    <a href="#" class="btn-empty">Стать наставником</a>
+                </div>
+            </div>
+            <img class="w-1/2" src="images/teacher.png" alt="Преподаватель">
+        </div>
+
+        <div class="blocks w-full grid grid-cols-4 grid-rows-2 gap-1">
+            <div class="block1 col-span-2 f-30 text-white flex items-end">Стать профессионалом в IT</div>
+            <div class="block2 f-30 text-white flex items-end">Точные науки</div>
+            <div class="block3 row-span-2 f-30 text-white flex items-end">И многое другое</div>
+            <div class="block4 f-30 text-white flex items-end">Выучить язык</div>
+            <div class="block5 f-30 text-white flex items-end">Повысить квалификацию</div>
+        </div>
+
+        <div class="be-mentor-block w-full flex justify-between items-center h-[600px]">
+            <img src="images/girl.png" alt="" сlass="w-1/2">
+            <div class="be-mentor-text w-1/2 flex flex-col gap-5 items-end">
+                <h1 class="f-60">Наставники - <span class="purple">профессионалы</span></h1>
+                <p class="text-end f-24">Мы гордимся нашей командой опытных экспертов, каждый из которых глубоко погружён в свою область
+                    знания. Наши наставники имеют обширный практический опыт и регулярно повышают квалификацию,
+                    благодаря чему способны передать вам актуальные знания и лучшие практики своей сферы деятельности.
+                </p>
+                <div class="banner-btns">
+                    <a href="#" class="btn-empty">Стать наставником</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="start-now-block w-full flex justify-between items-center h-[500px]">
+            <div class="start-now-text text-white w-1/2">
+                <h1 class="f-60">Начни сейчас</h1>
+                <p class="f-24">Ты хочешь стать лучше, сильнее, успешнее? Тогда сделай первый шаг прямо сейчас! Зарегистрируйся на
+                    нашей платформе и открой двери к новым возможностям, карьерному росту и успеху.</p>
+            </div>
+            <form action="" class="start-now text-white flex flex-col gap-5 items-center w-1/3">
+                <p class="f-24">Регистрация</p>
+                <input type="email" placeholder="Email">
+                <input type="password" placeholder="Пароль">
+                <a href="#" class="btn-empty">Зарегистрироваться</a>
+            </form>
+            <img src="images/books.png" alt="Книги">
+        </div>
+    </main>
+    
+    <footer class="flex justify-between items-center w-full">
+        <div class="logo">EduMentor</div>
+        <p>©2025 EduMentor Все права защищены</p>
+        <div class="gap-2 flex">
+            <img src="images/vk.png" alt="Вконтакте">
+            <img src="images/telegram.png" alt="Телеграм">
+        </div>
+    </footer>
+</body>
+
+</html>

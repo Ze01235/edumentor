@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Наставники</title>
+</head>
+
+<body>
+    <header class="fixed flex justify-between items-center w-full h-1/15 bg-white/50 backdrop-blur-md">
+        <div class="logo"><a href="index.html">EduMentor</a></div>
+        <div class="nav flex gap-10">
+            <a href="meetings.html" class="no-underline f-24">Встречи</a>
+            <a href="mentors.html" class="no-underline f-24">Наставники</a>
+        </div>
+        <div class="nav-btns flex gap-10">
+            <a href="register.html" class="btn-empty f-14">Стать наставником</a>
+            <a href="register.html" class="btn f-14">Зарегистрироваться</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="flex gap-5 pt-20">
+            <div class="filters w-1/4">
+                <div class="search flex">
+                    <img src="images/search.png" alt="Поиск">
+                    <input type="text">
+                </div>
+                <div class="categories pt-3">
+                    <h2 class="f-30 pb-2">Категории</h2>
+                    <form action="">
+                        <div class="flex gap-2">
+                            <label class="custom-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                              </label>
+                            <p class="f-24">Python</p>
+                        </div>
+                        
+                        <div class="flex gap-2">
+                            <input class="checkbox" type="checkbox">
+                            <p class="f-24">Python</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <input class="checkbox" type="checkbox">
+                            <p class="f-24">Python</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <input class="checkbox" type="checkbox">
+                            <p class="f-24">Python</p>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+            <div class="w-full flex flex-col gap-5">
+                <a href="view.html">
+                    <div class="mentor-card w-full flex">
+                        <div class="mentor-img w-1/4 "></div>
+                        <div class="w-full p-10">
+                            <p class="f-14 "><span class="purple">PHP-разработчик</span></p>
+                            <h2 class="f-30 pb-5">Иванов Иван Иванович, 25 лет</h2>
+                            <p>Привет! Я — опытный PHP-программист, увлечённый созданием высокопроизводительных
+                                веб-решений и элегантных приложений. Мои компетенции включают разработку
+                                бэкенд-инфраструктуры, оптимизацию производительности серверов и создание сложных
+                                архитектур на популярных фреймворках Laravel, Symfony и Yii.</p>
+                        </div>
+                    </div>
+                </a>
+                <a href="view.html">
+                    <div class="mentor-card w-full flex">
+                        <div class="mentor-img w-1/4 "></div>
+                        <div class="w-full p-10">
+                            <p class="f-14 "><span class="purple">PHP-разработчик</span></p>
+                            <h2 class="f-30 pb-5">Иванов Иван Иванович, 25 лет</h2>
+                            <p>Привет! Я — опытный PHP-программист, увлечённый созданием высокопроизводительных
+                                веб-решений и элегантных приложений. Мои компетенции включают разработку
+                                бэкенд-инфраструктуры, оптимизацию производительности серверов и создание сложных
+                                архитектур на популярных фреймворках Laravel, Symfony и Yii.</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="flex justify-between items-center w-full">
+        <div class="logo">EduMentor</div>
+        <p>©2025 EduMentor Все права защищены</p>
+        <div class="gap-2 flex">
+            <img src="images/vk.png" alt="Вконтакте">
+            <img src="images/telegram.png" alt="Телеграм">
+        </div>
+    </footer>
+</body>
+
+</html>
